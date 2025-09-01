@@ -3,39 +3,26 @@
 export const uiProjects = [
   {
     id: 1,
-    title: "Fantasy RPG Interface",
-    description: "Complete UI system for a medieval fantasy RPG including inventory, character stats, quest journal, and HUD elements with mystical glowing effects.",
+    title: "Fantasy RPG Interface System",
+    description: "Comprehensive UI system for a medieval fantasy RPG featuring inventory management, character progression, quest tracking, and interactive HUD elements with custom animations and responsive design.",
     images: [
       "https://images.unsplash.com/photo-1602576666092-bf6447a729fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1545235617-9465d2a55698?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1547119957-637f8679db1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
+      "https://images.unsplash.com/photo-1545235617-9465d2a55698?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
     ],
-    technologies: ["Roblox Studio", "Adobe XD", "Figma"],
-    year: "2024"
+    technologies: ["Roblox Studio", "Adobe XD", "Figma", "Lua Scripting"],
+    year: "2024",
+    featured: true
   },
   {
     id: 2,
     title: "Sci-Fi Battle Arena HUD",
-    description: "Futuristic heads-up display for a competitive PvP game featuring health bars, weapon selection, minimap, and team communication interface.",
+    description: "Advanced heads-up display for competitive PvP gameplay featuring real-time health monitoring, weapon systems, minimap integration, and team communication interfaces.",
     images: [
-      "https://images.unsplash.com/photo-1558655146-d09347e92766?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1730830741396-ffb85bb2e983?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxnYW1lJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc1NjcxMjg3N3ww&ixlib=rb-4.1.0&q=85",
-      "https://images.pexels.com/photos/9833533/pexels-photo-9833533.jpeg"
+      "https://images.unsplash.com/photo-1547119957-637f8679db1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
     ],
-    technologies: ["Roblox Studio", "Photoshop", "Blender"],
-    year: "2024"
-  },
-  {
-    id: 3,
-    title: "Mobile-Friendly Shop System",
-    description: "Responsive shop interface optimized for mobile Roblox players with smooth scrolling, category filters, and animated purchase confirmations.",
-    images: [
-      "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg",
-      "https://images.pexels.com/photos/8762852/pexels-photo-8762852.jpeg",
-      "https://images.unsplash.com/photo-1602576666092-bf6447a729fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
-    ],
-    technologies: ["Roblox Studio", "Sketch", "Figma"],
-    year: "2023"
+    technologies: ["Roblox Studio", "Photoshop", "UI Animation"],
+    year: "2024",
+    featured: false
   }
 ];
 
@@ -43,21 +30,57 @@ export const scriptingProjects = [
   {
     id: 1,
     title: "Advanced Combat System",
-    description: "Complex melee and ranged combat mechanics with combo system, damage calculation, and weapon durability.",
-    images: [],
-    technologies: ["Lua", "Roblox Studio", "ReplicatedStorage"],
-    year: "2024"
+    description: "Sophisticated combat mechanics featuring combo systems, damage calculation, weapon durability, and special ability cooldowns with smooth animations and sound integration.",
+    videos: [
+      "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1558655146-d09347e92766?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    technologies: ["Lua", "Roblox Studio", "ReplicatedStorage", "RemoteEvents"],
+    year: "2024",
+    featured: true
+  },
+  {
+    id: 2,
+    title: "Player Data Management",
+    description: "Robust data persistence system handling player progression, inventory, achievements, and settings with automatic backup and error handling.",
+    videos: [
+      "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1730830741396-ffb85bb2e983?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxnYW1lJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc1NjcxMjg3N3ww&ixlib=rb-4.1.0&q=85"
+    ],
+    technologies: ["Lua", "DataStore Service", "JSON", "Error Handling"],
+    year: "2023",
+    featured: false
   }
 ];
 
 export const modelProjects = [
   {
     id: 1,
-    title: "Medieval Castle Assets",
-    description: "Complete set of 3D models for medieval themed games including buildings, props, and environmental elements.",
-    images: [],
-    technologies: ["Blender", "Roblox Studio", "Substance Painter"],
-    year: "2024"
+    title: "Medieval Castle Asset Pack",
+    description: "Complete collection of medieval architecture including castle walls, towers, gates, and interior furnishings with optimized polygon counts and detailed textures.",
+    images: [
+      "https://images.pexels.com/photos/9833533/pexels-photo-9833533.jpeg",
+      "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg"
+    ],
+    technologies: ["Blender", "Roblox Studio", "Substance Painter", "UV Mapping"],
+    year: "2024",
+    featured: true
+  },
+  {
+    id: 2,
+    title: "Futuristic Weapon Collection",
+    description: "High-quality sci-fi weapon models with animated components, particle effects, and modular design for easy customization and gameplay integration.",
+    images: [
+      "https://images.pexels.com/photos/8762852/pexels-photo-8762852.jpeg"
+    ],
+    technologies: ["Blender", "Roblox Studio", "Animation", "Materials"],
+    year: "2024",
+    featured: false
   }
 ];
 
@@ -65,20 +88,50 @@ export const buildProjects = [
   {
     id: 1,
     title: "Mystical Forest Environment",
-    description: "Large-scale environment build featuring magical forests, ancient ruins, and interactive elements.",
-    images: [],
-    technologies: ["Roblox Studio", "Terrain Editor", "Part Manipulation"],
-    year: "2024"
+    description: "Expansive magical forest environment featuring ancient trees, mystical creatures, hidden paths, and interactive elements that respond to player actions.",
+    images: [
+      "https://images.unsplash.com/photo-1602576666092-bf6447a729fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1545235617-9465d2a55698?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    technologies: ["Roblox Studio", "Terrain Editor", "Lighting", "Part Scripting"],
+    year: "2024",
+    featured: true
+  },
+  {
+    id: 2,
+    title: "Cyberpunk City District",
+    description: "Detailed urban environment with neon lighting, interactive buildings, vehicle spawning systems, and dynamic weather effects creating an immersive city experience.",
+    images: [
+      "https://images.unsplash.com/photo-1547119957-637f8679db1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    technologies: ["Roblox Studio", "Lighting", "Materials", "Particle Systems"],
+    year: "2023",
+    featured: false
   }
 ];
 
 export const vfxProjects = [
   {
     id: 1,
-    title: "Spell Effects Collection",
-    description: "Particle effects for various magical spells including fire, ice, lightning, and healing effects.",
-    images: [],
-    technologies: ["Roblox Particle System", "Lua Scripts", "GUI Effects"],
-    year: "2024"
+    title: "Magical Spell Effects Library",
+    description: "Comprehensive collection of particle-based spell effects including fire, ice, lightning, healing, and teleportation with customizable parameters and timing.",
+    images: [
+      "https://images.unsplash.com/photo-1558655146-d09347e92766?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHx1aSUyMGRlc2lnbnxlbnwwfHx8fDE3NTY3MTI4OTJ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1730830741396-ffb85bb2e983?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxnYW1lJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc1NjcxMjg3N3ww&ixlib=rb-4.1.0&q=85"
+    ],
+    technologies: ["Roblox Particle System", "Lua Scripts", "Tween Service", "Lighting"],
+    year: "2024",
+    featured: true
+  },
+  {
+    id: 2,
+    title: "Environmental Atmosphere Pack",
+    description: "Atmospheric effects including fog, rain, snow, dust storms, and magical auras designed to enhance game environment immersion and mood.",
+    images: [
+      "https://images.pexels.com/photos/9833533/pexels-photo-9833533.jpeg"
+    ],
+    technologies: ["Particle Systems", "Atmosphere", "Post Effects", "Scripting"],
+    year: "2024",
+    featured: false
   }
 ];
